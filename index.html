@@ -79,11 +79,11 @@
     }
 
     .hero-app-icon {
-      width: 96px;
-      height: 96px;
-      border-radius: 24px;
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
       object-fit: cover;
-      margin: 0 auto 22px;
+      margin: 0 auto 16px;
       display: block;
       box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.22);
     }
@@ -112,7 +112,7 @@
                   radial-gradient(circle at 85% 25%, rgba(99, 102, 241, 0.28), transparent 45%),
                   linear-gradient(135deg, #0B1120 0%, #172554 48%, #1D4ED8 100%);
       color: white;
-      padding: 76px 24px 96px;
+      padding: 52px 24px 78px;
       text-align: center;
       position: relative;
       overflow: hidden;
@@ -129,7 +129,7 @@
     }
 
     .hero-inner {
-      max-width: 880px;
+      max-width: 960px;
       margin: 0 auto;
       position: relative;
       z-index: 1;
@@ -142,43 +142,44 @@
       background: rgba(255, 255, 255, 0.12);
       backdrop-filter: blur(8px);
       border: 1px solid rgba(255, 255, 255, 0.24);
-      padding: 7px 16px;
+      padding: 6px 15px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       color: #E0F2FE;
     }
 
     .hero h1 {
-      font-size: clamp(32px, 5vw, 52px);
+      font-size: clamp(30px, 4.6vw, 48px);
       font-weight: 800;
       line-height: 1.13;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
       letter-spacing: -0.025em;
     }
 
     .hero p {
-      font-size: clamp(16px, 2.2vw, 18.5px);
+      font-size: clamp(15.5px, 2vw, 18px);
       color: rgba(226, 232, 240, 0.92);
       max-width: 680px;
-      margin: 0 auto 28px;
+      margin: 0 auto 26px;
     }
 
     .format-pills {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
-      margin-bottom: 36px;
+      gap: 8px;
+      margin-top: 28px;
+      margin-bottom: 0;
     }
 
     .format-pill {
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.2);
-      padding: 7px 15px;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
       backdrop-filter: blur(6px);
       transition: background 0.2s, transform 0.2s;
@@ -560,16 +561,6 @@
         PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), UYAP (UDF), AutoCAD (DXF) ve görsellerinizi
         internete veya buluta yüklemeden doğrudan telefonunuzda görüntüleyin, düzenleyin ve dönüştürün.
       </p>
-      <div class="format-pills">
-        <span class="format-pill">📄 PDF</span>
-        <span class="format-pill">📝 Word (DOCX)</span>
-        <span class="format-pill">📊 Excel (XLSX)</span>
-        <span class="format-pill">📽️ PowerPoint (PPTX)</span>
-        <span class="format-pill">⚖️ UYAP (UDF)</span>
-        <span class="format-pill">📐 AutoCAD (DXF)</span>
-        <span class="format-pill">🖼️ Görsel</span>
-      </div>
-
       <!-- Mağaza linkleri hazır olduğunda href değerlerini App Store ve Google Play URL'leriyle güncelleyin -->
       <div class="store-buttons">
         <a href="#support" class="store-btn store-btn-apple" aria-label="App Store">
@@ -598,6 +589,16 @@
             <span class="store-title">Google Play <span class="store-soon">Yakında</span></span>
           </span>
         </a>
+      </div>
+
+      <div class="format-pills">
+        <span class="format-pill">📄 PDF</span>
+        <span class="format-pill">📝 Word (DOCX)</span>
+        <span class="format-pill">📊 Excel (XLSX)</span>
+        <span class="format-pill">📽️ PowerPoint (PPTX)</span>
+        <span class="format-pill">⚖️ UYAP (UDF)</span>
+        <span class="format-pill">📐 AutoCAD (DXF)</span>
+        <span class="format-pill">🖼️ Görsel</span>
       </div>
     </div>
   </section>
