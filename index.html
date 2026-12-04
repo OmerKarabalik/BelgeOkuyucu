@@ -279,8 +279,8 @@
 
     /* Highlights Strip */
     .stats-strip {
-      max-width: 1040px;
-      margin: -42px auto 40px;
+      max-width: 1120px;
+      margin: -44px auto 44px;
       padding: 0 24px;
       position: relative;
       z-index: 2;
@@ -289,28 +289,81 @@
     .stats-grid {
       background: white;
       border-radius: 24px;
-      padding: 24px;
+      padding: 18px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 18px;
-      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
-      border: 1px solid rgba(226, 232, 240, 0.9);
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.08);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+
+    .stat-item {
+      padding: 16px 14px;
+      border-radius: 16px;
       text-align: center;
+      position: relative;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .stat-item:hover {
+      background: #F8FAFC;
+      transform: translateY(-2px);
+    }
+
+    .stat-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: -6px;
+      top: 18%;
+      height: 64%;
+      width: 1px;
+      background: #E2E8F0;
+    }
+
+    .stat-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+      border: 1px solid #BFDBFE;
+      font-size: 19px;
+      margin-bottom: 10px;
     }
 
     .stat-num {
-      font-size: 26px;
+      font-size: clamp(18px, 2.1vw, 24px);
       font-weight: 800;
+      line-height: 1.2;
+      white-space: nowrap;
       background: linear-gradient(135deg, #1E3A8A, #2563EB);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .stat-label {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--text-muted);
-      margin-top: 2px;
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 900px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .stat-item:not(:last-child)::after {
+        display: none;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* Sections */
@@ -551,21 +604,25 @@
 
   <div class="stats-strip">
     <div class="stats-grid">
-      <div>
+      <div class="stat-item">
+        <div class="stat-badge">📂</div>
         <div class="stat-num">15+ Format</div>
         <div class="stat-label">PDF, DOCX, XLSX, PPTX, UDF, DXF, Görsel</div>
       </div>
-      <div>
+      <div class="stat-item">
+        <div class="stat-badge">🛠️</div>
         <div class="stat-num">20+ Araç</div>
         <div class="stat-label">Birleştir, Böl, Sıkıştır, İmzala, Dönüştür</div>
       </div>
-      <div>
+      <div class="stat-item">
+        <div class="stat-badge">🌍</div>
         <div class="stat-num">23 Dil</div>
         <div class="stat-label">TR • EN • DE • FR • ES • AR • JA • KO • ZH</div>
       </div>
-      <div>
+      <div class="stat-item">
+        <div class="stat-badge">🔒</div>
         <div class="stat-num">%100 Çevrimdışı</div>
-        <div class="stat-label">Sunucusuz, Cihaz İçi İşlem</div>
+        <div class="stat-label">Sunucusuz, Cihaz İçi Güvenli İşlem</div>
       </div>
     </div>
   </div>
