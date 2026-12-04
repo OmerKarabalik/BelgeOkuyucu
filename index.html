@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Belge Okuyucu - Tüm Belgeleriniz Tek Uygulamada</title>
   <meta name="description" content="PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), UYAP (UDF), AutoCAD (DXF) ve görselleri 23 dilde %100 cihaz içi güvenle açın, düzenleyin ve dönüştürün.">
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <link rel="apple-touch-icon" href="app_icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -68,16 +70,22 @@
       letter-spacing: -0.02em;
     }
 
-    .logo-mark {
-      width: 36px;
-      height: 36px;
+    .logo-img {
+      width: 38px;
+      height: 38px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #FFFFFF;
-      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
+      object-fit: cover;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+    }
+
+    .hero-app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      object-fit: cover;
+      margin: 0 auto 22px;
+      display: block;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.22);
     }
 
     .logo span { color: var(--primary-mid); }
@@ -479,14 +487,7 @@
   <header>
     <div class="nav-container">
       <a href="#" class="logo">
-        <span class="logo-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="8" y1="13" x2="16" y2="13"/>
-            <line x1="8" y1="17" x2="13" y2="17"/>
-          </svg>
-        </span>
+        <img src="app_icon.png" alt="Belge Okuyucu" class="logo-img">
         Belge<span>Okuyucu</span>
       </a>
       <nav class="nav-links">
@@ -499,6 +500,7 @@
 
   <section class="hero">
     <div class="hero-inner">
+      <img src="app_icon.png" alt="Belge Okuyucu Uygulama İkonu" class="hero-app-icon">
       <div class="badge">✨ 23 Dilde Tam Destek • %100 Cihaz İçi & Güvenli</div>
       <h1>Tüm Belgelerinizi Tek Uygulamada Açın ve Dönüştürün</h1>
       <p>
